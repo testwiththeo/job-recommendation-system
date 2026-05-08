@@ -1,0 +1,35 @@
+# backend-specific .gitignore
+# (root .gitignore handles monorepo-level exclusions)
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Test artefacts
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Data (large files)
+*.csv
+*.parquet
+
+# Logs / IDE
+*.log
+.idea/
+.vscode/
+.DS_Store
+
+# Project briefs
+project_brief_be.md
